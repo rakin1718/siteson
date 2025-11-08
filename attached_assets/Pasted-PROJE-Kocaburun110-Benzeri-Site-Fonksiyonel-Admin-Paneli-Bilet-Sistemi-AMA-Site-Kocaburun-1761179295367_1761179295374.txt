@@ -1,0 +1,156 @@
+PROJE: Kocaburun110 Benzeri Site + Fonksiyonel Admin Paneli + Bilet Sistemi
+
+AMAÇ:
+- Site: Kocaburun110 tarzı modern ve sade görünümlü olacak.
+- Admin Paneli: Sitenin tüm bölümlerini tek yerden yönetebileceksin.
+- Kart Sistemi: Başlık, alt başlık, logo, link, arka plan ve sıralama tamamen kontrol edilecek.
+- Bilet Sistemi: Firma bazlı, kullanıcı adı ve yatırım tutarına göre otomatik bilet hesaplamalı olacak.
+
+--------------------------------------------------------
+1. ADMIN PANELİ GENEL YAPISI
+--------------------------------------------------------
+1.1 Sol Menü:
+- Dashboard (Özet ekranı)
+- Kart Yönetimi
+- Medya / Görseller
+- Sayfa Yönetimi
+- Kullanıcılar & Roller
+- Site Ayarları
+- Bilet Sistemi
+- Yedekleme / Geri Yükleme
+- Loglar / Raporlar
+- Çıkış
+
+1.2 Dashboard:
+- Toplam kart sayısı
+- Yayında / Taslak / Gizli kartlar
+- Son eklenen 5 kart
+- Hızlı eylemler: "Yeni Kart Ekle", "Yeni Firma Ekle", "Yedekle"
+- Performans özetleri ve sistem uyarıları
+
+1.3 Panel Özellikleri:
+- Rollere göre yetkilendirme: Süper Admin, Editör, Görüntüleyici
+- Oturum yönetimi ve zaman aşımı
+- Geri al / versiyon geçmişi
+- Canlı önizleme (preview)
+- Mobil uyumlu arayüz
+
+--------------------------------------------------------
+2. KART SİSTEMİ
+--------------------------------------------------------
+2.1 Kart Alanları:
+- Üst Başlık: Kartın ana başlığı (ör. "Yaz Dönemi Etkinliği")
+- Alt Başlık: Kısa açıklama (ör. "Her hafta yeni sürprizler!")
+- Logo / Görsel: Kartta gösterilecek logo veya ikon
+- Link: Kart tıklanınca gideceği adres
+- Link Açılış Şekli: Aynı sayfa veya yeni sekme
+- Arka Plan: Düz renk veya görsel
+- Durum: Yayınlandı / Taslak / Pasif
+- Sıralama: Kartların ekranda görünme sırası, sürükle-bırak ile değiştirilebilir
+- Etiket / Kategori: Kartları kategorize etmek için
+- Zamanlı Görünürlük: Kartın hangi tarihler arasında görüneceği
+- Mobil/desktop görünürlük toggle
+- Özel CSS class (gelişmiş kullanım için)
+- Analytics ID (opsiyonel, tıklama sayısı vb.)
+
+2.2 Kart Yönetimi:
+- Listeleme ve arama
+- Filtreleme: Yayında / Taslak / Gizli
+- Toplu işlemler: aktif/pasif, sil, kopyala
+- Önizleme ve sürükle-bırak sıralama
+- Kart eklerken üst başlık, alt başlık, logo, link ve arka plan tek formda girilecek
+
+--------------------------------------------------------
+3. MEDYA / GÖRSELLER
+--------------------------------------------------------
+- Site logosu ve favicon
+- Kartlarda kullanılacak görseller
+- Arka planlar (renk veya resim)
+- Dosya yükleme ve seçme
+- Görsellerin boyut ve format kontrolü
+- Yüklenen görseller admin panelinden seçilebilir
+- Mobil uyumlu görüntüleme
+
+--------------------------------------------------------
+4. SAYFA YÖNETİMİ
+--------------------------------------------------------
+- Ana Sayfa: Başlık, alt yazı, arka plan seçimi
+- Hakkımızda: Başlık, metin, görsel
+- İletişim: Adres, telefon, e-posta
+- SEO: Title, description, anahtar kelime (opsiyonel)
+- Menü yönetimi: Hamburger menüde sekmeler ekleme/kaldırma
+
+--------------------------------------------------------
+5. BİLET SİSTEMİ
+--------------------------------------------------------
+5.1 Kullanıcı Tarafı:
+- Hamburger menüde özel sekme: "Bilet Sistemi"
+- Firma logoları listelenir (ör. Tarafbet, Primebahis, MitoBet vb.)
+- Firma seçildiğinde form açılır:
+    - Kullanıcı Adı: Zorunlu
+    - Yatırım Tutarı: Zorunlu
+    - Otomatik Bilet Hesaplama: Yatırım / Bilet Fiyatı
+    - Bilgilendirme: “1 Bilet = 500₺” gibi metin gösterilir
+- Gönder tuşuna basınca bilet başvurusu admin paneline düşer
+- Kullanıcıya onay mesajı gösterilir
+
+5.2 Admin Paneli:
+- Sol menü: Bilet Sistemi
+- Alt başlıklar:
+    - Bilet Ayarları: Bilet fiyatı, minimum yatırım, bilgilendirme metni
+    - Firma Yönetimi: Firma adı, logo, URL, durum (aktif/pasif)
+    - Bilet Başvuruları: ID, Tarih, Firma, Kullanıcı Adı, Tutar, Bilet Sayısı, Durum (Beklemede / Onaylandı / Reddedildi)
+    - Raporlama: Toplam başvuru, onaylanan, reddedilen, toplam yatırım, toplam verilen bilet
+- İşlemler: Onayla / Reddet / Sil / Detay
+- Otomatik hesaplama: yatırım tutarı / bilet fiyatı → bilet sayısı
+
+--------------------------------------------------------
+6. KULLANICI YÖNETİMİ
+--------------------------------------------------------
+- Admin ekle / sil
+- Roller: Süper Admin, Editör, Görüntüleyici
+- Şifre değiştirme
+- Oturum yönetimi ve güvenlik
+- Spam engeli ve IP kontrolü
+
+--------------------------------------------------------
+7. SİTE AYARLARI
+--------------------------------------------------------
+- Site adı, logo, domain
+- E-posta adresleri
+- Renk teması (açık/koyu)
+- Sosyal medya linkleri
+- Google Analytics veya benzeri takip kodları
+- Yedekleme ve geri yükleme opsiyonları
+
+--------------------------------------------------------
+8. ÖN YÜZ ENTEGRASYONU
+--------------------------------------------------------
+- Kartlar grid düzeninde (ör. 3 sütun önerisi)
+- Üst başlık ve alt başlık kartın içinde
+- Logo kartta köşe veya ortada
+- Kart arka planı admin panelinden seçilen renk veya görsel
+- Link tıklama: yeni sekme veya aynı sayfa
+- Bilet sistemi sayfası panelde ayarlanan firmalar ve logo ile gösterilecek
+- Mobil uyumlu ve responsive tasarım
+
+--------------------------------------------------------
+9. EK ÖZELLİKLER
+--------------------------------------------------------
+- Drag & Drop: Kart sıralamasını değiştirme
+- Önizleme: Değişiklikleri yayına almadan görme
+- Toplu işlemler: birden fazla kartı veya başvuruyu yönetme
+- Sürükle-bırak veya checkbox ile toplu onay/red
+- Tüm değişiklikler panelde kaydedilir ve loglanır
+- Tüm sistem mobil cihazlarda düzgün çalışır
+
+--------------------------------------------------------
+10. ÖZET
+--------------------------------------------------------
+- Site tamamen **Kocaburun110 görünümünde**, sade ve şık
+- Admin paneli **çok fonksiyonlu ve yönetilebilir**
+- Kart sistemi eksiksiz: başlık, alt başlık, logo, link, arka plan, sıralama
+- Bilet sistemi: yatırım tutarına göre otomatik bilet, firma seçimi, kullanıcı adı, admin paneli üzerinden onay/red
+- Medya yönetimi ve site ayarları tek panelden
+- Raporlama, yedekleme ve güvenlik entegre
+- Her şeyi tek panelden kontrol edebileceksin, kullanıcıya doğrudan müdahale gerekmez
